@@ -1,0 +1,8 @@
+{
+  "name": "Remix repository-LearnLoop.",
+  "description": "Learnloop - Không học lại tất cả – Học đúng điều còn thiếu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

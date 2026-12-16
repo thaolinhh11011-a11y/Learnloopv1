@@ -1,0 +1,109 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "Tài khoản người dùng đã xác thực với vai trò được gán từ backend",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128 },
+        "role": { "type": "string", "enum": ["student", "teacher", "parent"] },
+        "displayName": { "type": "string", "maxLength": 120 },
+        "assignedClassIds": { "type": "array" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "role", "displayName"]
+    },
+    "Class": {
+      "title": "Class",
+      "description": "Lớp học thuộc Trường Tiểu học, THCS & THPT FPT Bắc Giang",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 64 },
+        "name": { "type": "string", "maxLength": 40 },
+        "grade": { "type": "string", "maxLength": 30 },
+        "teacherId": { "type": "string", "maxLength": 128 },
+        "school": { "type": "string", "maxLength": 160 }
+      },
+      "required": ["id", "name", "teacherId"]
+    },
+    "Student": {
+      "title": "Student",
+      "description": "Hồ sơ học sinh gắn với lớp và mã ẩn danh gửi AI",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 64 },
+        "anonymousCode": { "type": "string", "pattern": "^[A-Z0-9_-]{3,32}$" },
+        "classId": { "type": "string", "maxLength": 64 },
+        "fullName": { "type": "string", "maxLength": 120 },
+        "loopiPersona": { "type": "string", "enum": ["minh_nam", "an_nu"] }
+      },
+      "required": ["id", "anonymousCode", "classId"]
+    },
+    "ParentLink": {
+      "title": "ParentLink",
+      "description": "Liên kết xác minh giữa phụ huynh và học sinh",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 64 },
+        "parentId": { "type": "string", "maxLength": 128 },
+        "studentId": { "type": "string", "maxLength": 64 },
+        "verified": { "type": "boolean" }
+      },
+      "required": ["id", "parentId", "studentId", "verified"]
+    },
+    "Subject": { "title": "Subject", "description": "Môn học", "type": "object", "properties": { "id": { "type": "string" }, "name": { "type": "string" } } },
+    "Topic": { "title": "Topic", "description": "Chủ đề môn học", "type": "object", "properties": { "id": { "type": "string" }, "subjectId": { "type": "string" }, "title": { "type": "string" } } },
+    "KnowledgeNode": { "title": "KnowledgeNode", "description": "Mã kiến thức thống nhất (TP-01..TP-08)", "type": "object", "properties": { "id": { "type": "string" }, "title": { "type": "string" }, "curriculumRequirement": { "type": "string" } } },
+    "LearningMaterial": { "title": "LearningMaterial", "description": "Học liệu được giáo viên duyệt", "type": "object", "properties": { "id": { "type": "string" }, "knowledgeId": { "type": "string" }, "approvalStatus": { "type": "string" } } },
+    "Question": { "title": "Question", "description": "Ngân hàng câu hỏi chẩn đoán/luyện tập/đánh giá lại", "type": "object", "properties": { "id": { "type": "string" }, "knowledgeId": { "type": "string" }, "phase": { "type": "string" }, "approvalStatus": { "type": "string" } } },
+    "LearningInterruption": { "title": "LearningInterruption", "description": "Bản ghi gián đoạn học tập (không chứa dữ liệu bệnh lý)", "type": "object", "properties": { "id": { "type": "string" }, "studentId": { "type": "string" }, "disruptionType": { "type": "string" } } },
+    "Assessment": { "title": "Assessment", "description": "Đề đánh giá chẩn đoán theo mã kiến thức", "type": "object", "properties": { "id": { "type": "string" }, "studentId": { "type": "string" }, "status": { "type": "string" } } },
+    "AssessmentAttempt": { "title": "AssessmentAttempt", "description": "Lần làm bài đánh giá của học sinh", "type": "object", "properties": { "id": { "type": "string" }, "assessmentId": { "type": "string" }, "studentId": { "type": "string" } } },
+    "StudentAnswer": { "title": "StudentAnswer", "description": "Câu trả lời chi tiết từng câu hỏi", "type": "object", "properties": { "questionId": { "type": "string" }, "studentAnswer": { "type": "string" }, "isBlank": { "type": "boolean" } } },
+    "KnowledgeResult": { "title": "KnowledgeResult", "description": "Tổng hợp điểm quy tắc theo mã kiến thức", "type": "object", "properties": { "knowledgeId": { "type": "string" }, "correctCount": { "type": "integer" }, "totalCount": { "type": "integer" } } },
+    "AIAnalysis": { "title": "AIAnalysis", "description": "Kết quả phân tích JSON Schema từ Gemini AI (ẩn danh)", "type": "object", "properties": { "id": { "type": "string" }, "anonymousCode": { "type": "string" }, "source": { "type": "string" } } },
+    "LearningPlan": { "title": "LearningPlan", "description": "Lộ trình cá nhân hóa đã qua kiểm duyệt", "type": "object", "properties": { "id": { "type": "string" }, "studentId": { "type": "string" }, "status": { "type": "string" } } },
+    "LearningTask": { "title": "LearningTask", "description": "Nhiệm vụ từng trạm trong lộ trình", "type": "object", "properties": { "id": { "type": "string" }, "knowledgeId": { "type": "string" } } },
+    "PracticeAttempt": { "title": "PracticeAttempt", "description": "Kết quả luyện tập có gợi ý", "type": "object", "properties": { "id": { "type": "string" }, "stepId": { "type": "string" } } },
+    "Reassessment": { "title": "Reassessment", "description": "Kết quả đánh giá lại bằng câu tương đương", "type": "object", "properties": { "id": { "type": "string" }, "stepId": { "type": "string" } } },
+    "TeacherApproval": { "title": "TeacherApproval", "description": "Xác nhận chuyên môn của giáo viên", "type": "object", "properties": { "id": { "type": "string" }, "teacherId": { "type": "string" }, "targetId": { "type": "string" } } },
+    "ProgressRecord": { "title": "ProgressRecord", "description": "Lịch sử tiến bộ trước/sau theo vòng lặp", "type": "object", "properties": { "id": { "type": "string" }, "studentId": { "type": "string" } } },
+    "Achievement": { "title": "Achievement", "description": "Sao tri thức, mảnh ghép, huy hiệu nỗ lực", "type": "object", "properties": { "studentId": { "type": "string" }, "stars": { "type": "integer" } } },
+    "Survey": { "title": "Survey", "description": "Khảo sát trực tuyến do giáo viên phát hành", "type": "object", "properties": { "id": { "type": "string" }, "title": { "type": "string" }, "status": { "type": "string" } } },
+    "SurveyResponse": { "title": "SurveyResponse", "description": "Phản hồi khảo sát thực tế", "type": "object", "properties": { "id": { "type": "string" }, "surveyId": { "type": "string" } } },
+    "Feedback": { "title": "Feedback", "description": "Nhận xét giữa giáo viên và phụ huynh", "type": "object", "properties": { "id": { "type": "string" }, "studentId": { "type": "string" } } },
+    "EvidenceFile": { "title": "EvidenceFile", "description": "Tệp/ảnh minh chứng triển khai thực tế", "type": "object", "properties": { "id": { "type": "string" }, "title": { "type": "string" } } },
+    "AIUsageLog": { "title": "AIUsageLog", "description": "Nhật ký kiểm soát chi phí, độ trễ và kiểm duyệt AI", "type": "object", "properties": { "id": { "type": "string" }, "model": { "type": "string" }, "latencyMs": { "type": "integer" } } },
+    "AuditLog": { "title": "AuditLog", "description": "Nhật ký kiểm toán truy cập và phân quyền", "type": "object", "properties": { "id": { "type": "string" }, "action": { "type": "string" }, "allowed": { "type": "boolean" } } }
+  },
+  "firestore": {
+    "/users/{userId}": { "schema": { "$ref": "#/entities/User" }, "description": "Hồ sơ người dùng và vai trò được xác thực" },
+    "/classes/{classId}": { "schema": { "$ref": "#/entities/Class" }, "description": "Danh sách lớp học do giáo viên phụ trách" },
+    "/students/{studentId}": { "schema": { "$ref": "#/entities/Student" }, "description": "Hồ sơ học sinh theo lớp" },
+    "/parentLinks/{linkId}": { "schema": { "$ref": "#/entities/ParentLink" }, "description": "Liên kết phụ huynh - học sinh hợp lệ" },
+    "/subjects/{subjectId}": { "schema": { "$ref": "#/entities/Subject" }, "description": "Danh mục môn học" },
+    "/topics/{topicId}": { "schema": { "$ref": "#/entities/Topic" }, "description": "Chủ đề kiến thức" },
+    "/knowledgeNodes/{nodeId}": { "schema": { "$ref": "#/entities/KnowledgeNode" }, "description": "8 mạch kiến thức chuẩn" },
+    "/learningMaterials/{materialId}": { "schema": { "$ref": "#/entities/LearningMaterial" }, "description": "Học liệu đã duyệt" },
+    "/questions/{questionId}": { "schema": { "$ref": "#/entities/Question" }, "description": "Ngân hàng câu hỏi" },
+    "/learningInterruptions/{interruptionId}": { "schema": { "$ref": "#/entities/LearningInterruption" }, "description": "Ghi nhận gián đoạn học tập" },
+    "/assessments/{assessmentId}": { "schema": { "$ref": "#/entities/Assessment" }, "description": "Bài đánh giá chẩn đoán" },
+    "/assessmentAttempts/{attemptId}": { "schema": { "$ref": "#/entities/AssessmentAttempt" }, "description": "Bài làm của học sinh" },
+    "/studentAnswers/{answerId}": { "schema": { "$ref": "#/entities/StudentAnswer" }, "description": "Câu trả lời từng câu" },
+    "/knowledgeResults/{resultId}": { "schema": { "$ref": "#/entities/KnowledgeResult" }, "description": "Kết quả theo mã kiến thức" },
+    "/aiAnalyses/{analysisId}": { "schema": { "$ref": "#/entities/AIAnalysis" }, "description": "Phân tích từ Gemini AI" },
+    "/learningPlans/{planId}": { "schema": { "$ref": "#/entities/LearningPlan" }, "description": "Lộ trình cá nhân hóa" },
+    "/learningTasks/{taskId}": { "schema": { "$ref": "#/entities/LearningTask" }, "description": "Nhiệm vụ từng trạm" },
+    "/practiceAttempts/{practiceId}": { "schema": { "$ref": "#/entities/PracticeAttempt" }, "description": "Lượt luyện tập" },
+    "/reassessments/{reassessId}": { "schema": { "$ref": "#/entities/Reassessment" }, "description": "Lượt đánh giá lại" },
+    "/teacherApprovals/{approvalId}": { "schema": { "$ref": "#/entities/TeacherApproval" }, "description": "Xác nhận giáo viên" },
+    "/progressRecords/{recordId}": { "schema": { "$ref": "#/entities/ProgressRecord" }, "description": "Bản ghi tiến độ" },
+    "/achievements/{achievementId}": { "schema": { "$ref": "#/entities/Achievement" }, "description": "Thành tích học sinh" },
+    "/surveys/{surveyId}": { "schema": { "$ref": "#/entities/Survey" }, "description": "Khảo sát trực tuyến" },
+    "/surveyResponses/{responseId}": { "schema": { "$ref": "#/entities/SurveyResponse" }, "description": "Phản hồi khảo sát" },
+    "/feedback/{feedbackId}": { "schema": { "$ref": "#/entities/Feedback" }, "description": "Trao đổi giáo viên - phụ huynh" },
+    "/evidenceFiles/{fileId}": { "schema": { "$ref": "#/entities/EvidenceFile" }, "description": "Minh chứng triển khai AI Educamp" },
+    "/aiUsageLogs/{logId}": { "schema": { "$ref": "#/entities/AIUsageLog" }, "description": "Nhật ký sử dụng AI" },
+    "/auditLogs/{auditId}": { "schema": { "$ref": "#/entities/AuditLog" }, "description": "Nhật ký kiểm toán phân quyền" }
+  }
+}

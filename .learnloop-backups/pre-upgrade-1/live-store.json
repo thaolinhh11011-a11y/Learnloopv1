@@ -1,0 +1,1211 @@
+{
+  "lastSavedAt": "2026-12-14T19:17:54.971Z",
+  "lastBackupAt": null,
+  "classroom": {
+    "id": "CLS-5A3-LIVE",
+    "name": "5A3",
+    "grade": "Lớp 5",
+    "school": "Trường Tiểu học, THCS & THPT FPT Bắc Giang",
+    "academicYear": "2026–2027",
+    "teacherId": "TCH-5A3-LIVE",
+    "teacherName": "Nguyễn Thảo Linh",
+    "assignedSubjects": [
+      "Toán",
+      "Tiếng Việt",
+      "Khoa học",
+      "Lịch sử và Địa lí"
+    ]
+  },
+  "classrooms": [
+    {
+      "id": "CLS-5A3-LIVE",
+      "name": "5A3",
+      "grade": "Lớp 5",
+      "school": "Trường Tiểu học, THCS & THPT FPT Bắc Giang",
+      "academicYear": "2026–2027",
+      "teacherId": "TCH-5A3-LIVE",
+      "teacherName": "Nguyễn Thảo Linh",
+      "assignedSubjects": [
+        "Toán",
+        "Tiếng Việt",
+        "Khoa học",
+        "Lịch sử và Địa lí"
+      ]
+    }
+  ],
+  "students": [],
+  "studentAuth": {},
+  "disruptions": [],
+  "materials": [],
+  "questions": [
+    {
+      "id": "Q-TP01-D1",
+      "knowledgeId": "TP-01",
+      "phase": "diagnostic",
+      "level": "nhận_biết",
+      "type": "mcq",
+      "prompt": "Số thập phân nào biểu diễn cách đọc: \"Hai mươi lăm phẩy không bốn\"?",
+      "options": [
+        "25,4",
+        "25,04",
+        "20,54",
+        "25,004"
+      ],
+      "correctAnswer": "25,04",
+      "solution": "\"Hai mươi lăm\" là phần nguyên 25; \"không bốn\" ở phần thập phân là 04, nên viết là 25,04.",
+      "teacherApprovedHint": "Hãy tách câu đọc thành hai phần ở hai bên chữ \"phẩy\", chú ý chữ số 0 đứng sau dấu phẩy.",
+      "commonMistake": "Bỏ quên chữ số 0 ở hàng phần mười nên viết nhầm thành 25,4.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP01-D2",
+      "knowledgeId": "TP-01",
+      "phase": "diagnostic",
+      "level": "thông_hiểu",
+      "type": "fill_blank",
+      "prompt": "Viết số thập phân gồm \"bảy đơn vị và chín phần trăm\" (dùng dấu phẩy).",
+      "correctAnswer": "7,09",
+      "acceptedVariants": [
+        "7,09",
+        "7.09"
+      ],
+      "solution": "Bảy đơn vị là phần nguyên 7; chín phần trăm nghĩa là hàng phần mười bằng 0 và hàng phần trăm bằng 9, viết là 7,09.",
+      "teacherApprovedHint": "Hàng phần mười không có giá trị thì ta điền chữ số 0 vào hàng đó trước khi viết 9 ở hàng phần trăm.",
+      "commonMistake": "Viết nhầm thành 7,9 (tức là 7 đơn vị 9 phần mười).",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP01-P1",
+      "knowledgeId": "TP-01",
+      "phase": "practice",
+      "level": "nhận_biết",
+      "type": "mcq",
+      "prompt": "Số 104,038 đọc đúng là gì?",
+      "options": [
+        "Một trăm linh tư phẩy ba mươi tám",
+        "Một trăm linh tư phẩy không trăm ba mươi tám",
+        "Một trăm linh bốn phẩy không ba tám",
+        "Mười bốn phẩy không ba tám"
+      ],
+      "correctAnswer": "Một trăm linh tư phẩy không trăm ba mươi tám",
+      "solution": "Phần nguyên là 104 (một trăm linh tư), phần thập phân là 038 (không trăm ba mươi tám).",
+      "teacherApprovedHint": "Đọc đầy đủ phần nguyên trước dấu phẩy, sau đó đọc rõ phần thập phân có chữ số 0 đứng đầu.",
+      "commonMistake": "Quên đọc chữ số 0 ngay sau dấu phẩy.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP01-P2",
+      "knowledgeId": "TP-01",
+      "phase": "practice",
+      "level": "thông_hiểu",
+      "type": "true_false",
+      "prompt": "Khẳng định: Số \"không phẩy không năm\" viết là 0,05. Đúng hay Sai?",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "correctAnswer": "Đúng",
+      "solution": "Phần nguyên là 0, sau dấu phẩy có chữ số 0 ở hàng phần mười và chữ số 5 ở hàng phần trăm → 0,05.",
+      "teacherApprovedHint": "Kiểm tra từng chữ số ngay sau dấu phẩy theo thứ tự: không rồi đến năm.",
+      "commonMistake": "Nhầm lẫn giữa 0,5 và 0,05.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP01-R1",
+      "knowledgeId": "TP-01",
+      "phase": "reassessment",
+      "level": "nhận_biết",
+      "type": "mcq",
+      "prompt": "Số thập phân biểu diễn cách đọc \"Ba mươi sáu phẩy không bảy\" là:",
+      "options": [
+        "36,7",
+        "36,07",
+        "36,007",
+        "30,67"
+      ],
+      "correctAnswer": "36,07",
+      "solution": "Phần nguyên 36, phần thập phân 07 → 36,07.",
+      "teacherApprovedHint": "Chú ý chữ \"không\" đứng ngay sau chữ \"phẩy\".",
+      "commonMistake": "Bỏ sót số 0 viết thành 36,7.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP01-R2",
+      "knowledgeId": "TP-01",
+      "phase": "reassessment",
+      "level": "thông_hiểu",
+      "type": "fill_blank",
+      "prompt": "Viết số thập phân gồm \"chín đơn vị và bốn phần trăm\".",
+      "correctAnswer": "9,04",
+      "acceptedVariants": [
+        "9,04",
+        "9.04"
+      ],
+      "solution": "Chín đơn vị là 9; bốn phần trăm nghĩa là 0 phần mười, 4 phần trăm → 9,04.",
+      "teacherApprovedHint": "Phần trăm là vị trí thứ hai sau dấu phẩy.",
+      "commonMistake": "Viết thành 9,4.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP02-D1",
+      "knowledgeId": "TP-02",
+      "phase": "diagnostic",
+      "level": "nhận_biết",
+      "type": "mcq",
+      "prompt": "Trong số thập phân 42,685, chữ số 8 thuộc hàng nào?",
+      "options": [
+        "Hàng phần mười",
+        "Hàng phần trăm",
+        "Hàng phần nghìn",
+        "Hàng chục"
+      ],
+      "correctAnswer": "Hàng phần trăm",
+      "solution": "Sau dấu phẩy: 6 là hàng phần mười, 8 là hàng phần trăm, 5 là hàng phần nghìn.",
+      "teacherApprovedHint": "Đếm từ dấu phẩy sang phải: vị trí thứ 1 là phần mười, thứ 2 là phần trăm.",
+      "commonMistake": "Nhầm thứ tự ngược với phần nguyên nên gọi là hàng chục hoặc phần mười.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP02-D2",
+      "knowledgeId": "TP-02",
+      "phase": "diagnostic",
+      "level": "thông_hiểu",
+      "type": "true_false",
+      "prompt": "Khẳng định: Hai số 6,4 và 6,40 có giá trị bằng nhau. Đúng hay Sai?",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "correctAnswer": "Đúng",
+      "solution": "Khi viết thêm chữ số 0 vào tận cùng bên phải phần thập phân thì được số thập phân bằng nó: 6,4 = 6,40.",
+      "teacherApprovedHint": "4 phần mười tương đương với 40 phần trăm.",
+      "commonMistake": "Cho rằng 6,40 lớn hơn 6,4 vì thấy số 40 lớn hơn số 4.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP02-P1",
+      "knowledgeId": "TP-02",
+      "phase": "practice",
+      "level": "thông_hiểu",
+      "type": "fill_blank",
+      "prompt": "Giá trị của chữ số 5 trong số 13,054 là bao nhiêu? (viết dạng số thập phân)",
+      "correctAnswer": "0,05",
+      "acceptedVariants": [
+        "0,05",
+        "0.05"
+      ],
+      "solution": "Chữ số 5 nằm ở hàng phần trăm nên có giá trị là 5/100 = 0,05.",
+      "teacherApprovedHint": "Thay tất cả các chữ số khác bằng 0 và giữ nguyên dấu phẩy ở đúng vị trí.",
+      "commonMistake": "Viết thành 0,5 hoặc 5.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP02-P2",
+      "knowledgeId": "TP-02",
+      "phase": "practice",
+      "level": "vận_dụng",
+      "type": "mcq",
+      "prompt": "Số nào dưới đây KHÔNG bằng 8,5?",
+      "options": [
+        "8,50",
+        "8,500",
+        "8,05",
+        "8,5000"
+      ],
+      "correctAnswer": "8,05",
+      "solution": "8,05 có chữ số 0 ở hàng phần mười và 5 ở hàng phần trăm, khác với 8,5 (5 ở hàng phần mười).",
+      "teacherApprovedHint": "Chữ số 0 chỉ không làm đổi giá trị khi nằm ở tận cùng bên phải phần thập phân.",
+      "commonMistake": "Nhầm chữ số 0 xen giữa dấu phẩy và số 5 cũng không làm đổi giá trị.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP02-R1",
+      "knowledgeId": "TP-02",
+      "phase": "reassessment",
+      "level": "nhận_biết",
+      "type": "mcq",
+      "prompt": "Trong số thập phân 19,372, chữ số 7 thuộc hàng nào?",
+      "options": [
+        "Hàng phần mười",
+        "Hàng phần trăm",
+        "Hàng phần nghìn",
+        "Hàng đơn vị"
+      ],
+      "correctAnswer": "Hàng phần trăm",
+      "solution": "3 ở hàng phần mười, 7 ở hàng phần trăm, 2 ở hàng phần nghìn.",
+      "teacherApprovedHint": "Xem chữ số 7 đứng ở vị trí thứ mấy sau dấu phẩy.",
+      "commonMistake": "Nhầm với hàng phần mười.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP02-R2",
+      "knowledgeId": "TP-02",
+      "phase": "reassessment",
+      "level": "thông_hiểu",
+      "type": "fill_blank",
+      "prompt": "Giá trị của chữ số 3 trong số 7,039 là bao nhiêu? (viết dạng số thập phân)",
+      "correctAnswer": "0,03",
+      "acceptedVariants": [
+        "0,03",
+        "0.03"
+      ],
+      "solution": "Chữ số 3 ở hàng phần trăm nên giá trị là 0,03.",
+      "teacherApprovedHint": "Đưa phần nguyên về 0, giữ dấu phẩy và chữ số 0 ở hàng phần mười.",
+      "commonMistake": "Viết nhầm 0,3.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP03-D1",
+      "knowledgeId": "TP-03",
+      "phase": "diagnostic",
+      "level": "thông_hiểu",
+      "type": "mcq",
+      "prompt": "So sánh hai số thập phân 3,4 và 3,15. Khẳng định nào đúng?",
+      "options": [
+        "3,4 < 3,15",
+        "3,4 > 3,15",
+        "3,4 = 3,15",
+        "Không so sánh được"
+      ],
+      "correctAnswer": "3,4 > 3,15",
+      "solution": "Phần nguyên đều là 3. Hàng phần mười: 4 > 1 nên 3,4 > 3,15 (hoặc viết 3,40 > 3,15).",
+      "teacherApprovedHint": "Thêm chữ số 0 vào đuôi 3,4 thành 3,40 rồi so sánh với 3,15.",
+      "commonMistake": "So sánh như số tự nhiên sau dấu phẩy (thấy 15 > 4 nên chọn 3,15 lớn hơn).",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP03-D2",
+      "knowledgeId": "TP-03",
+      "phase": "diagnostic",
+      "level": "thông_hiểu",
+      "type": "mcq",
+      "prompt": "Số lớn nhất trong các số: 5,62 ; 5,7 ; 5,099 ; 5,68 là số nào?",
+      "options": [
+        "5,62",
+        "5,7",
+        "5,099",
+        "5,68"
+      ],
+      "correctAnswer": "5,7",
+      "solution": "Cân bằng 3 chữ số thập phân: 5,620 ; 5,700 ; 5,099 ; 5,680. Số lớn nhất là 5,700 tức 5,7.",
+      "teacherApprovedHint": "So sánh hàng phần mười trước: số nào có hàng phần mười lớn nhất (khi phần nguyên bằng nhau) thì lớn nhất.",
+      "commonMistake": "Chọn 5,099 vì thấy có nhiều chữ số nhất.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP03-P1",
+      "knowledgeId": "TP-03",
+      "phase": "practice",
+      "level": "thông_hiểu",
+      "type": "true_false",
+      "prompt": "Khẳng định: 12,08 > 12,1 vì 8 lớn hơn 1. Đúng hay Sai?",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "correctAnswer": "Sai",
+      "solution": "Sai. Hàng phần mười của 12,08 là 0, còn của 12,1 là 1. Vì 0 < 1 nên 12,08 < 12,10.",
+      "teacherApprovedHint": "Viết 12,1 thành 12,10 để so sánh phần trăm 08 và 10.",
+      "commonMistake": "Bỏ qua chữ số 0 ở hàng phần mười.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP03-P2",
+      "knowledgeId": "TP-03",
+      "phase": "practice",
+      "level": "vận_dụng",
+      "type": "fill_blank",
+      "prompt": "Điền dấu thích hợp (> , < , =) vào chỗ chấm: 9,5 ... 9,499",
+      "correctAnswer": ">",
+      "acceptedVariants": [
+        ">"
+      ],
+      "solution": "9,5 = 9,500 > 9,499 vì ở hàng phần mười có 5 > 4.",
+      "teacherApprovedHint": "So sánh lần lượt từ trái sang phải ngay từ hàng phần mười.",
+      "commonMistake": "Nghĩ 499 lớn hơn 5 nên điền dấu <.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP03-R1",
+      "knowledgeId": "TP-03",
+      "phase": "reassessment",
+      "level": "thông_hiểu",
+      "type": "mcq",
+      "prompt": "Trong các cặp so sánh sau, cặp nào ĐÚNG?",
+      "options": [
+        "4,2 < 4,19",
+        "4,2 > 4,19",
+        "4,2 = 4,19",
+        "4,09 > 4,1"
+      ],
+      "correctAnswer": "4,2 > 4,19",
+      "solution": "4,2 = 4,20 > 4,19.",
+      "teacherApprovedHint": "Đổi 4,2 thành 4,20 trước khi so sánh.",
+      "commonMistake": "Cho rằng 19 > 2.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP03-R2",
+      "knowledgeId": "TP-03",
+      "phase": "reassessment",
+      "level": "thông_hiểu",
+      "type": "mcq",
+      "prompt": "Số bé nhất trong các số: 7,3 ; 7,28 ; 7,095 ; 7,29 là:",
+      "options": [
+        "7,3",
+        "7,28",
+        "7,095",
+        "7,29"
+      ],
+      "correctAnswer": "7,095",
+      "solution": "Ở hàng phần mười: 7,095 có chữ số 0 nhỏ hơn 2 và 3 nên 7,095 bé nhất.",
+      "teacherApprovedHint": "Xét chữ số hàng phần mười của cả 4 số.",
+      "commonMistake": "Nhìn 095 tưởng lớn hơn 3.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP04-D1",
+      "knowledgeId": "TP-04",
+      "phase": "diagnostic",
+      "level": "nhận_biết",
+      "type": "fill_blank",
+      "prompt": "Tính: 3,45 + 2,3 = ?",
+      "correctAnswer": "5,75",
+      "acceptedVariants": [
+        "5,75",
+        "5.75"
+      ],
+      "solution": "Đặt dấu phẩy thẳng cột: 3,45 + 2,30 = 5,75.",
+      "teacherApprovedHint": "Viết 2,3 thành 2,30 để phần thập phân thẳng hàng phần trăm và phần mười.",
+      "commonMistake": "Cộng lệch hàng thành 3,68.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP04-D2",
+      "knowledgeId": "TP-04",
+      "phase": "diagnostic",
+      "level": "thông_hiểu",
+      "type": "mcq",
+      "prompt": "Kết quả của phép tính 12,8 + 4,65 là:",
+      "options": [
+        "16,45",
+        "17,45",
+        "13,265",
+        "59,3"
+      ],
+      "correctAnswer": "17,45",
+      "solution": "12,80 + 4,65: 0+5=5; 8+6=14 viết 4 nhớ 1; 12+4+1=17 → 17,45.",
+      "teacherApprovedHint": "Đừng quên nhớ 1 từ hàng phần mười sang hàng đơn vị khi 8 + 6 = 14.",
+      "commonMistake": "Quên nhớ 1 sang phần nguyên nên ra 16,45.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP04-P1",
+      "knowledgeId": "TP-04",
+      "phase": "practice",
+      "level": "nhận_biết",
+      "type": "fill_blank",
+      "prompt": "Tính: 6,7 + 2,85 = ?",
+      "correctAnswer": "9,55",
+      "acceptedVariants": [
+        "9,55",
+        "9.55"
+      ],
+      "solution": "6,70 + 2,85 = 9,55.",
+      "teacherApprovedHint": "Thẳng dấu phẩy, cộng 6,70 với 2,85.",
+      "commonMistake": "Không thêm 0 dẫn đến lệch cột.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP04-P2",
+      "knowledgeId": "TP-04",
+      "phase": "practice",
+      "level": "thông_hiểu",
+      "type": "true_false",
+      "prompt": "Phép tính 5,6 + 3,7 = 8,13. Đúng hay Sai?",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "correctAnswer": "Sai",
+      "solution": "Sai. 6 + 7 = 13 viết 3 nhớ 1 sang phần nguyên; 5 + 3 + 1 = 9 → kết quả đúng là 9,3.",
+      "teacherApprovedHint": "Khi tổng hàng phần mười từ 10 trở lên phải nhớ sang hàng đơn vị.",
+      "commonMistake": "Viết cả 13 vào sau dấu phẩy thành 8,13.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP04-R1",
+      "knowledgeId": "TP-04",
+      "phase": "reassessment",
+      "level": "nhận_biết",
+      "type": "fill_blank",
+      "prompt": "Tính: 4,25 + 3,6 = ?",
+      "correctAnswer": "7,85",
+      "acceptedVariants": [
+        "7,85",
+        "7.85"
+      ],
+      "solution": "4,25 + 3,60 = 7,85.",
+      "teacherApprovedHint": "Viết 3,6 = 3,60 rồi cộng thẳng cột.",
+      "commonMistake": "Cộng lệch thành 4,61.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP04-R2",
+      "knowledgeId": "TP-04",
+      "phase": "reassessment",
+      "level": "thông_hiểu",
+      "type": "mcq",
+      "prompt": "Kết quả của phép tính 14,7 + 3,58 là:",
+      "options": [
+        "17,28",
+        "18,28",
+        "15,058",
+        "18,128"
+      ],
+      "correctAnswer": "18,28",
+      "solution": "14,70 + 3,58 = 18,28.",
+      "teacherApprovedHint": "Kiểm tra lại phần nhớ ở hàng phần mười.",
+      "commonMistake": "Quên nhớ 1 thành 17,28.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP05-D1",
+      "knowledgeId": "TP-05",
+      "phase": "diagnostic",
+      "level": "nhận_biết",
+      "type": "fill_blank",
+      "prompt": "Tính: 7,5 - 2,25 = ?",
+      "correctAnswer": "5,25",
+      "acceptedVariants": [
+        "5,25",
+        "5.25"
+      ],
+      "solution": "Viết 7,50 - 2,25 = 5,25.",
+      "teacherApprovedHint": "Thêm chữ số 0 thành 7,50 trước khi trừ 2,25.",
+      "commonMistake": "Hạ thẳng số 5 của 2,25 xuống hoặc ra 5,35.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP05-D2",
+      "knowledgeId": "TP-05",
+      "phase": "diagnostic",
+      "level": "thông_hiểu",
+      "type": "mcq",
+      "prompt": "Kết quả của phép tính 10 - 3,45 là:",
+      "options": [
+        "7,45",
+        "6,55",
+        "6,65",
+        "7,55"
+      ],
+      "correctAnswer": "6,55",
+      "solution": "Viết 10 = 10,00. Đặt tính 10,00 - 3,45 = 6,55.",
+      "teacherApprovedHint": "Số tự nhiên 10 có thể viết là 10,00 để đặt tính thẳng dấu phẩy.",
+      "commonMistake": "Lấy 10 - 3 = 7 rồi giữ nguyên ,45 thành 7,45.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP05-P1",
+      "knowledgeId": "TP-05",
+      "phase": "practice",
+      "level": "thông_hiểu",
+      "type": "fill_blank",
+      "prompt": "Tính: 9,4 - 4,68 = ?",
+      "correctAnswer": "4,72",
+      "acceptedVariants": [
+        "4,72",
+        "4.72"
+      ],
+      "solution": "9,40 - 4,68 = 4,72.",
+      "teacherApprovedHint": "Viết 9,40 rồi thực hiện mượn 1 từ trái sang phải.",
+      "commonMistake": "Quên trả 1 đã mượn.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP05-P2",
+      "knowledgeId": "TP-05",
+      "phase": "practice",
+      "level": "thông_hiểu",
+      "type": "true_false",
+      "prompt": "Phép tính 6 - 1,2 = 5,2. Đúng hay Sai?",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "correctAnswer": "Sai",
+      "solution": "Sai. 6,0 - 1,2 = 4,8.",
+      "teacherApprovedHint": "Viết 6 thành 6,0 rồi trừ 1,2.",
+      "commonMistake": "Quên mượn ở phần thập phân.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP05-R1",
+      "knowledgeId": "TP-05",
+      "phase": "reassessment",
+      "level": "nhận_biết",
+      "type": "fill_blank",
+      "prompt": "Tính: 8,6 - 3,35 = ?",
+      "correctAnswer": "5,25",
+      "acceptedVariants": [
+        "5,25",
+        "5.25"
+      ],
+      "solution": "8,60 - 3,35 = 5,25.",
+      "teacherApprovedHint": "Thêm chữ số 0 vào 8,6 thành 8,60.",
+      "commonMistake": "Ra 5,35.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP05-R2",
+      "knowledgeId": "TP-05",
+      "phase": "reassessment",
+      "level": "thông_hiểu",
+      "type": "mcq",
+      "prompt": "Kết quả của phép tính 12 - 4,35 là:",
+      "options": [
+        "8,35",
+        "7,65",
+        "7,75",
+        "8,65"
+      ],
+      "correctAnswer": "7,65",
+      "solution": "12,00 - 4,35 = 7,65.",
+      "teacherApprovedHint": "Viết 12 = 12,00 rồi đặt tính thẳng cột.",
+      "commonMistake": "Ra 8,35.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP06-D1",
+      "knowledgeId": "TP-06",
+      "phase": "diagnostic",
+      "level": "nhận_biết",
+      "type": "fill_blank",
+      "prompt": "Tính: 2,5 × 0,4 = ? (viết kết quả gọn nhất)",
+      "correctAnswer": "1",
+      "acceptedVariants": [
+        "1",
+        "1,0",
+        "1.0",
+        "1,00",
+        "1.00"
+      ],
+      "solution": "25 × 4 = 100. Tổng số chữ số thập phân ở hai thừa số là 2 → 1,00 = 1.",
+      "teacherApprovedHint": "Nhân 25 × 4 trước, sau đó đếm tổng chữ số sau dấu phẩy của 2,5 và 0,4.",
+      "commonMistake": "Chỉ tách 1 chữ số thập phân thành 10.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP06-D2",
+      "knowledgeId": "TP-06",
+      "phase": "diagnostic",
+      "level": "thông_hiểu",
+      "type": "mcq",
+      "prompt": "Kết quả của phép tính 0,35 × 100 là:",
+      "options": [
+        "3,5",
+        "35",
+        "0,035",
+        "350"
+      ],
+      "correctAnswer": "35",
+      "solution": "Nhân nhẩm với 100 ta dịch dấu phẩy sang phải 2 chữ số → 35.",
+      "teacherApprovedHint": "100 có hai chữ số 0 nên dịch dấu phẩy sang phải 2 bước.",
+      "commonMistake": "Dịch nhầm sang trái hoặc chỉ dịch 1 chữ số.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP06-P1",
+      "knowledgeId": "TP-06",
+      "phase": "practice",
+      "level": "thông_hiểu",
+      "type": "fill_blank",
+      "prompt": "Tính: 1,6 × 0,2 = ?",
+      "correctAnswer": "0,32",
+      "acceptedVariants": [
+        "0,32",
+        "0.32"
+      ],
+      "solution": "16 × 2 = 32. Tổng 2 chữ số thập phân → 0,32.",
+      "teacherApprovedHint": "Đặt dấu phẩy sao cho tích có 2 chữ số sau dấu phẩy.",
+      "commonMistake": "Đặt dấu phẩy thẳng cột ra 3,2.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP06-P2",
+      "knowledgeId": "TP-06",
+      "phase": "practice",
+      "level": "nhận_biết",
+      "type": "mcq",
+      "prompt": "Tính nhẩm 4,82 × 0,1 được kết quả là:",
+      "options": [
+        "48,2",
+        "0,482",
+        "482",
+        "0,0482"
+      ],
+      "correctAnswer": "0,482",
+      "solution": "Nhân một số thập phân với 0,1 ta chỉ việc dịch dấu phẩy sang trái 1 chữ số → 0,482.",
+      "teacherApprovedHint": "Nhân với 0,1 làm giá trị nhỏ đi 10 lần nên dịch dấu phẩy sang trái 1 chữ số.",
+      "commonMistake": "Dịch sang phải thành 48,2.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP06-R1",
+      "knowledgeId": "TP-06",
+      "phase": "reassessment",
+      "level": "nhận_biết",
+      "type": "fill_blank",
+      "prompt": "Tính: 1,5 × 0,6 = ? (viết kết quả gọn nhất)",
+      "correctAnswer": "0,9",
+      "acceptedVariants": [
+        "0,9",
+        "0.9",
+        "0,90",
+        "0.90"
+      ],
+      "solution": "15 × 6 = 90. Tổng 2 chữ số thập phân → 0,90 = 0,9.",
+      "teacherApprovedHint": "15 × 6 rồi tách 2 chữ số thập phân.",
+      "commonMistake": "Ra 9 hoặc 9,0.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP06-R2",
+      "knowledgeId": "TP-06",
+      "phase": "reassessment",
+      "level": "thông_hiểu",
+      "type": "mcq",
+      "prompt": "Kết quả của phép tính 0,47 × 100 là:",
+      "options": [
+        "4,7",
+        "47",
+        "470",
+        "0,047"
+      ],
+      "correctAnswer": "47",
+      "solution": "Dịch dấu phẩy sang phải 2 chữ số → 47.",
+      "teacherApprovedHint": "Nhân với 100 thì dịch dấu phẩy sang phải 2 bước.",
+      "commonMistake": "Dịch 1 bước ra 4,7.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP07-D1",
+      "knowledgeId": "TP-07",
+      "phase": "diagnostic",
+      "level": "thông_hiểu",
+      "type": "fill_blank",
+      "prompt": "Tính: 4,2 : 0,6 = ?",
+      "correctAnswer": "7",
+      "acceptedVariants": [
+        "7",
+        "7,0",
+        "7.0"
+      ],
+      "solution": "Dịch dấu phẩy cả số bị chia và số chia sang phải 1 chữ số: 42 : 6 = 7.",
+      "teacherApprovedHint": "Số chia 0,6 có 1 chữ số sau dấu phẩy. Hãy dịch dấu phẩy cả hai số sang phải 1 bước trước khi chia.",
+      "commonMistake": "Lấy 42 : 6 = 7 rồi vẫn đặt dấu phẩy thành 0,7.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP07-D2",
+      "knowledgeId": "TP-07",
+      "phase": "diagnostic",
+      "level": "thông_hiểu",
+      "type": "mcq",
+      "prompt": "Kết quả của phép chia 12,6 : 3 là:",
+      "options": [
+        "42",
+        "4,2",
+        "0,42",
+        "4,02"
+      ],
+      "correctAnswer": "4,2",
+      "solution": "12 chia 3 được 4, viết dấu phẩy vào thương, hạ 6 chia 3 được 2 → 4,2.",
+      "teacherApprovedHint": "Chia hết phần nguyên 12 : 3 = 4, đặt dấu phẩy rồi mới hạ chữ số thập phân 6.",
+      "commonMistake": "Quên viết dấu phẩy ở thương.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP07-P1",
+      "knowledgeId": "TP-07",
+      "phase": "practice",
+      "level": "thông_hiểu",
+      "type": "fill_blank",
+      "prompt": "Tính: 6,4 : 0,8 = ?",
+      "correctAnswer": "8",
+      "acceptedVariants": [
+        "8",
+        "8,0",
+        "8.0"
+      ],
+      "solution": "Dịch dấu phẩy sang phải 1 chữ số: 64 : 8 = 8.",
+      "teacherApprovedHint": "Biến số chia 0,8 thành 8 thì 6,4 cũng thành 64.",
+      "commonMistake": "Viết nhầm thương thành 0,8.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP07-P2",
+      "knowledgeId": "TP-07",
+      "phase": "practice",
+      "level": "vận_dụng",
+      "type": "mcq",
+      "prompt": "Để thực hiện phép chia 15 : 0,25, ta chuyển thành phép chia số tự nhiên nào?",
+      "options": [
+        "150 : 25",
+        "1500 : 25",
+        "15 : 25",
+        "1,5 : 25"
+      ],
+      "correctAnswer": "1500 : 25",
+      "solution": "Số chia 0,25 có 2 chữ số thập phân nên viết thêm 2 chữ số 0 vào bên phải số bị chia 15 → 1500 : 25.",
+      "teacherApprovedHint": "Đếm xem số chia 0,25 có mấy chữ số sau dấu phẩy để thêm bấy nhiêu số 0 vào số bị chia.",
+      "commonMistake": "Chỉ thêm 1 chữ số 0 thành 150 : 25.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP07-R1",
+      "knowledgeId": "TP-07",
+      "phase": "reassessment",
+      "level": "thông_hiểu",
+      "type": "fill_blank",
+      "prompt": "Tính: 5,4 : 0,9 = ?",
+      "correctAnswer": "6",
+      "acceptedVariants": [
+        "6",
+        "6,0",
+        "6.0"
+      ],
+      "solution": "Dịch dấu phẩy sang phải 1 chữ số: 54 : 9 = 6.",
+      "teacherApprovedHint": "Chuyển cả 5,4 và 0,9 sang phải 1 chữ số.",
+      "commonMistake": "Ra 0,6.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP07-R2",
+      "knowledgeId": "TP-07",
+      "phase": "reassessment",
+      "level": "thông_hiểu",
+      "type": "mcq",
+      "prompt": "Kết quả của phép chia 15,9 : 3 là:",
+      "options": [
+        "53",
+        "5,3",
+        "0,53",
+        "5,03"
+      ],
+      "correctAnswer": "5,3",
+      "solution": "15 : 3 = 5, viết dấu phẩy, 9 : 3 = 3 → 5,3.",
+      "teacherApprovedHint": "Đặt dấu phẩy ngay sau khi chia xong phần nguyên.",
+      "commonMistake": "Quên dấu phẩy thành 53.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP08-D1",
+      "knowledgeId": "TP-08",
+      "phase": "diagnostic",
+      "level": "vận_dụng",
+      "type": "fill_blank",
+      "prompt": "Một hộp sữa cân nặng 0,45 kg. Hỏi 4 hộp sữa như thế cân nặng bao nhiêu ki-lô-gam?",
+      "correctAnswer": "1,8",
+      "acceptedVariants": [
+        "1,8",
+        "1.8",
+        "1,80",
+        "1.80"
+      ],
+      "solution": "4 hộp sữa nặng: 0,45 × 4 = 1,80 = 1,8 (kg).",
+      "teacherApprovedHint": "Mỗi hộp nặng 0,45 kg, có 4 hộp thì ta dùng phép nhân.",
+      "commonMistake": "Đặt nhầm dấu phẩy thành 18 hoặc 0,18.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP08-D2",
+      "knowledgeId": "TP-08",
+      "phase": "diagnostic",
+      "level": "vận_dụng",
+      "type": "mcq",
+      "prompt": "Một sợi ruy-băng dài 7,2 m được cắt đều thành 6 đoạn bằng nhau. Mỗi đoạn dài bao nhiêu mét?",
+      "options": [
+        "1,2 m",
+        "12 m",
+        "0,12 m",
+        "1,4 m"
+      ],
+      "correctAnswer": "1,2 m",
+      "solution": "Chiều dài mỗi đoạn: 7,2 : 6 = 1,2 (m).",
+      "teacherApprovedHint": "Chia đều thành 6 đoạn bằng nhau → thực hiện phép chia 7,2 : 6.",
+      "commonMistake": "Chia quên dấu phẩy thành 12 m.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP08-P1",
+      "knowledgeId": "TP-08",
+      "phase": "practice",
+      "level": "vận_dụng",
+      "type": "fill_blank",
+      "prompt": "Bạn Lan mua 3 quyển vở, mỗi quyển giá 6,5 nghìn đồng. Lan đưa cô bán hàng 25 nghìn đồng. Hỏi cô bán hàng trả lại Lan bao nhiêu nghìn đồng?",
+      "correctAnswer": "5,5",
+      "acceptedVariants": [
+        "5,5",
+        "5.5",
+        "5,50"
+      ],
+      "solution": "Tiền 3 quyển vở: 6,5 × 3 = 19,5 (nghìn đồng). Tiền trả lại: 25 - 19,5 = 5,5 (nghìn đồng).",
+      "teacherApprovedHint": "Bước 1: Tính tổng tiền 3 quyển vở. Bước 2: Lấy 25 trừ đi tổng tiền vừa tìm được.",
+      "commonMistake": "Quên nhân 3 mà lấy 25 - 6,5.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP08-P2",
+      "knowledgeId": "TP-08",
+      "phase": "practice",
+      "level": "vận_dụng",
+      "type": "short_essay",
+      "prompt": "Tự luận ngắn: Một bao gạo nặng 12,5 kg. Người ta chia đều vào các túi nhỏ, mỗi túi 2,5 kg. Hãy viết lời giải và đáp số tìm số túi gạo chia được.",
+      "correctAnswer": "5 túi",
+      "acceptedVariants": [
+        "5",
+        "5 túi",
+        "5 tui"
+      ],
+      "solution": "Số túi gạo chia được là: 12,5 : 2,5 = 5 (túi). Đáp số: 5 túi.",
+      "teacherApprovedHint": "Nêu rõ câu lời giải, phép tính 12,5 : 2,5 và đơn vị (túi).",
+      "commonMistake": "Nhầm phép chia thành phép nhân hoặc sai vị trí dấu phẩy.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP08-R1",
+      "knowledgeId": "TP-08",
+      "phase": "reassessment",
+      "level": "vận_dụng",
+      "type": "fill_blank",
+      "prompt": "Một túi kẹo nặng 0,35 kg. Hỏi 6 túi kẹo như thế cân nặng bao nhiêu ki-lô-gam?",
+      "correctAnswer": "2,1",
+      "acceptedVariants": [
+        "2,1",
+        "2.1",
+        "2,10",
+        "2.10"
+      ],
+      "solution": "0,35 × 6 = 2,1 (kg).",
+      "teacherApprovedHint": "Tính 0,35 × 6 rồi tách 2 chữ số ở phần thập phân.",
+      "commonMistake": "Đặt sai dấu phẩy ra 21 hoặc 0,21.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-TP08-R2",
+      "knowledgeId": "TP-08",
+      "phase": "reassessment",
+      "level": "vận_dụng",
+      "type": "mcq",
+      "prompt": "Một tấm vải dài 9,6 m được cắt đều thành 8 mảnh bằng nhau. Mỗi mảnh dài bao nhiêu mét?",
+      "options": [
+        "1,2 m",
+        "12 m",
+        "0,12 m",
+        "1,8 m"
+      ],
+      "correctAnswer": "1,2 m",
+      "solution": "9,6 : 8 = 1,2 (m).",
+      "teacherApprovedHint": "Thực hiện phép chia 9,6 : 8.",
+      "commonMistake": "Ra 12 m.",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "Q-SUP-TP01-P1",
+      "knowledgeId": "TP-01",
+      "phase": "practice",
+      "level": "nhận_biết",
+      "type": "mcq",
+      "prompt": "Số thập phân nào biểu diễn cách đọc: \"Mười tám phẩy không chín\"?",
+      "options": [
+        "18,9",
+        "18,09",
+        "18,009",
+        "10,89"
+      ],
+      "correctAnswer": "18,09",
+      "solution": "\"Mười tám\" là phần nguyên 18; \"không chín\" ở phần thập phân là 09 → 18,09.",
+      "teacherApprovedHint": "Kiểm tra chữ số 0 ngay sau dấu phẩy để không nhầm với 18,9.",
+      "commonMistake": "Bỏ quên chữ số 0 ở hàng phần mười.",
+      "approvalStatus": "pending"
+    },
+    {
+      "id": "Q-SUP-TP01-P2",
+      "knowledgeId": "TP-01",
+      "phase": "practice",
+      "level": "thông_hiểu",
+      "type": "fill_blank",
+      "prompt": "Viết số thập phân gồm \"mười hai đơn vị và năm phần nghìn\" (dùng dấu phẩy).",
+      "correctAnswer": "12,005",
+      "acceptedVariants": [
+        "12,005",
+        "12.005"
+      ],
+      "solution": "Phần nguyên là 12; hàng phần mười = 0, hàng phần trăm = 0, hàng phần nghìn = 5 → 12,005.",
+      "teacherApprovedHint": "Phần nghìn đứng ở vị trí thứ 3 sau dấu phẩy; hai vị trí trước đó điền chữ số 0.",
+      "commonMistake": "Viết nhầm thành 12,5 hoặc 12,05.",
+      "approvalStatus": "pending"
+    },
+    {
+      "id": "Q-SUP-TP02-P1",
+      "knowledgeId": "TP-02",
+      "phase": "practice",
+      "level": "nhận_biết",
+      "type": "mcq",
+      "prompt": "Trong số 65,409, chữ số 9 đứng ở hàng nào?",
+      "options": [
+        "Hàng phần mười",
+        "Hàng phần trăm",
+        "Hàng phần nghìn",
+        "Hàng đơn vị"
+      ],
+      "correctAnswer": "Hàng phần nghìn",
+      "solution": "Sau dấu phẩy từ trái sang phải: 4 (phần mười), 0 (phần trăm), 9 (phần nghìn).",
+      "teacherApprovedHint": "Đếm lần lượt 3 vị trí sau dấu phẩy: phần mười → phần trăm → phần nghìn.",
+      "commonMistake": "Nhầm chữ số 9 ở hàng phần trăm vì bỏ qua chữ số 0.",
+      "approvalStatus": "pending"
+    },
+    {
+      "id": "Q-SUP-TP02-P2",
+      "knowledgeId": "TP-02",
+      "phase": "practice",
+      "level": "thông_hiểu",
+      "type": "true_false",
+      "prompt": "Khẳng định: Số 3,200 bằng với số 3,2. Đúng hay Sai?",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "correctAnswer": "Đúng",
+      "solution": "Bớt các chữ số 0 ở tận cùng bên phải phần thập phân thì giá trị số không thay đổi: 3,200 = 3,2.",
+      "teacherApprovedHint": "Chỉ các chữ số 0 nằm ở cuối cùng bên phải phần thập phân mới có thể thêm hoặc bớt.",
+      "commonMistake": "Nghĩ 3,200 lớn hơn 3,2 vì 200 lớn hơn 2.",
+      "approvalStatus": "pending"
+    },
+    {
+      "id": "Q-SUP-TP03-P1",
+      "knowledgeId": "TP-03",
+      "phase": "practice",
+      "level": "thông_hiểu",
+      "type": "mcq",
+      "prompt": "Số bé nhất trong các số: 4,51 ; 4,499 ; 4,6 ; 4,502 là số nào?",
+      "options": [
+        "4,51",
+        "4,499",
+        "4,6",
+        "4,502"
+      ],
+      "correctAnswer": "4,499",
+      "solution": "Phần nguyên đều là 4. Ở hàng phần mười, 4,499 có chữ số 4 nhỏ hơn 5 và 6 nên 4,499 bé nhất.",
+      "teacherApprovedHint": "So sánh hàng phần mười trước tiên, chưa cần nhìn các chữ số phía sau.",
+      "commonMistake": "Thấy 499 nhiều chữ số nên tưởng lớn hơn 6.",
+      "approvalStatus": "pending"
+    },
+    {
+      "id": "Q-SUP-TP03-P2",
+      "knowledgeId": "TP-03",
+      "phase": "practice",
+      "level": "vận_dụng",
+      "type": "fill_blank",
+      "prompt": "Điền dấu thích hợp (> , < , =) vào chỗ chấm: 6,8 ... 6,79",
+      "correctAnswer": ">",
+      "acceptedVariants": [
+        ">"
+      ],
+      "solution": "Viết 6,8 = 6,80. So sánh với 6,79 thấy 80 phần trăm > 79 phần trăm nên 6,8 > 6,79.",
+      "teacherApprovedHint": "Thêm chữ số 0 vào sau 6,8 thành 6,80 rồi so sánh.",
+      "commonMistake": "So sánh 8 nhỏ hơn 79.",
+      "approvalStatus": "pending"
+    },
+    {
+      "id": "Q-SUP-TP04-P1",
+      "knowledgeId": "TP-04",
+      "phase": "practice",
+      "level": "nhận_biết",
+      "type": "fill_blank",
+      "prompt": "Tính: 8,35 + 4,2 = ?",
+      "correctAnswer": "12,55",
+      "acceptedVariants": [
+        "12,55",
+        "12.55"
+      ],
+      "solution": "Đặt dấu phẩy thẳng cột: 8,35 + 4,20 = 12,55.",
+      "teacherApprovedHint": "Viết 4,2 thành 4,20 để phần thập phân thẳng hàng phần trăm.",
+      "commonMistake": "Cộng lệch cột thành 8,77.",
+      "approvalStatus": "pending"
+    },
+    {
+      "id": "Q-SUP-TP04-P2",
+      "knowledgeId": "TP-04",
+      "phase": "practice",
+      "level": "thông_hiểu",
+      "type": "mcq",
+      "prompt": "Kết quả đúng của phép tính 7,9 + 2,45 là:",
+      "options": [
+        "9,35",
+        "10,35",
+        "9,54",
+        "10,25"
+      ],
+      "correctAnswer": "10,35",
+      "solution": "7,90 + 2,45: 0+5=5; 9+4=13 viết 3 nhớ 1; 7+2+1=10 → 10,35.",
+      "teacherApprovedHint": "Chú ý nhớ 1 sang phần nguyên khi 9 + 4 = 13.",
+      "commonMistake": "Quên nhớ 1 nên ra 9,35.",
+      "approvalStatus": "pending"
+    },
+    {
+      "id": "Q-SUP-TP05-P1",
+      "knowledgeId": "TP-05",
+      "phase": "practice",
+      "level": "nhận_biết",
+      "type": "fill_blank",
+      "prompt": "Tính: 11,3 - 5,45 = ?",
+      "correctAnswer": "5,85",
+      "acceptedVariants": [
+        "5,85",
+        "5.85"
+      ],
+      "solution": "Viết 11,30 - 5,45 = 5,85.",
+      "teacherApprovedHint": "Thêm 0 vào sau 11,3 thành 11,30 rồi trừ và nhớ từ phải sang trái.",
+      "commonMistake": "Hạ thẳng số 5 xuống thành 6,15.",
+      "approvalStatus": "pending"
+    },
+    {
+      "id": "Q-SUP-TP05-P2",
+      "knowledgeId": "TP-05",
+      "phase": "practice",
+      "level": "thông_hiểu",
+      "type": "mcq",
+      "prompt": "Kết quả của phép trừ 15 - 6,25 là:",
+      "options": [
+        "9,25",
+        "8,75",
+        "9,75",
+        "8,85"
+      ],
+      "correctAnswer": "8,75",
+      "solution": "Viết 15 = 15,00. Đặt tính 15,00 - 6,25 = 8,75.",
+      "teacherApprovedHint": "Số tự nhiên 15 viết là 15,00 để đặt tính trừ thẳng dấu phẩy.",
+      "commonMistake": "Lấy 15 - 6 = 9 rồi ghép ,25 thành 9,25.",
+      "approvalStatus": "pending"
+    },
+    {
+      "id": "Q-SUP-TP06-P1",
+      "knowledgeId": "TP-06",
+      "phase": "practice",
+      "level": "nhận_biết",
+      "type": "fill_blank",
+      "prompt": "Tính: 3,2 × 0,4 = ?",
+      "correctAnswer": "1,28",
+      "acceptedVariants": [
+        "1,28",
+        "1.28"
+      ],
+      "solution": "32 × 4 = 128. Cả hai thừa số có 2 chữ số thập phân nên tách từ phải sang 2 chữ số → 1,28.",
+      "teacherApprovedHint": "Đếm tổng số chữ số sau dấu phẩy của 3,2 và 0,4 là 2 chữ số.",
+      "commonMistake": "Chỉ tách 1 chữ số thập phân thành 12,8.",
+      "approvalStatus": "pending"
+    },
+    {
+      "id": "Q-SUP-TP06-P2",
+      "knowledgeId": "TP-06",
+      "phase": "practice",
+      "level": "thông_hiểu",
+      "type": "mcq",
+      "prompt": "Tính nhẩm 2,05 × 10 được kết quả là:",
+      "options": [
+        "0,205",
+        "20,5",
+        "205",
+        "2,050"
+      ],
+      "correctAnswer": "20,5",
+      "solution": "Nhân với 10 thì dịch dấu phẩy sang phải 1 chữ số → 20,5.",
+      "teacherApprovedHint": "Nhân với 10 làm số lớn lên 10 lần nên dịch dấu phẩy sang phải 1 bước.",
+      "commonMistake": "Dịch dấu phẩy sang trái.",
+      "approvalStatus": "pending"
+    },
+    {
+      "id": "Q-SUP-TP07-P1",
+      "knowledgeId": "TP-07",
+      "phase": "practice",
+      "level": "thông_hiểu",
+      "type": "fill_blank",
+      "prompt": "Tính: 7,2 : 0,9 = ?",
+      "correctAnswer": "8",
+      "acceptedVariants": [
+        "8",
+        "8,0",
+        "8.0"
+      ],
+      "solution": "Dịch dấu phẩy cả hai số sang phải 1 chữ số: 72 : 9 = 8.",
+      "teacherApprovedHint": "Biến số chia 0,9 thành 9 thì 7,2 thành 72.",
+      "commonMistake": "Viết thương nhầm thành 0,8.",
+      "approvalStatus": "pending"
+    },
+    {
+      "id": "Q-SUP-TP07-P2",
+      "knowledgeId": "TP-07",
+      "phase": "practice",
+      "level": "thông_hiểu",
+      "type": "mcq",
+      "prompt": "Kết quả của phép chia 18,6 : 3 là:",
+      "options": [
+        "62",
+        "6,2",
+        "0,62",
+        "6,02"
+      ],
+      "correctAnswer": "6,2",
+      "solution": "18 chia 3 bằng 6, viết dấu phẩy vào thương, 6 chia 3 bằng 2 → 6,2.",
+      "teacherApprovedHint": "Viết dấu phẩy ở thương ngay sau khi chia xong phần nguyên 18.",
+      "commonMistake": "Quên đặt dấu phẩy ở thương.",
+      "approvalStatus": "pending"
+    },
+    {
+      "id": "Q-SUP-TP08-P1",
+      "knowledgeId": "TP-08",
+      "phase": "practice",
+      "level": "vận_dụng",
+      "type": "word_problem",
+      "prompt": "Mỗi chai nước đựng 0,75 lít nước. Hỏi 4 chai nước như thế đựng được bao nhiêu lít nước?",
+      "correctAnswer": "3",
+      "acceptedVariants": [
+        "3",
+        "3,0",
+        "3.0",
+        "3,00",
+        "3.00"
+      ],
+      "solution": "4 chai đựng được: 0,75 × 4 = 3,00 = 3 (lít).",
+      "teacherApprovedHint": "Thực hiện phép nhân 0,75 × 4 và nhớ đếm 2 chữ số sau dấu phẩy.",
+      "commonMistake": "Đặt nhầm dấu phẩy ra 30 hoặc 0,3.",
+      "approvalStatus": "pending"
+    },
+    {
+      "id": "Q-SUP-TP08-P2",
+      "knowledgeId": "TP-08",
+      "phase": "practice",
+      "level": "vận_dụng",
+      "type": "mcq",
+      "prompt": "Một sợi dây dài 8,4 m được cắt đều thành 4 đoạn. Hỏi mỗi đoạn dài bao nhiêu mét?",
+      "options": [
+        "21 m",
+        "2,1 m",
+        "0,21 m",
+        "2,4 m"
+      ],
+      "correctAnswer": "2,1 m",
+      "solution": "Mỗi đoạn dài: 8,4 : 4 = 2,1 (m).",
+      "teacherApprovedHint": "Chia đều thành 4 đoạn thì dùng phép chia 8,4 : 4.",
+      "commonMistake": "Quên dấu phẩy thành 21 m.",
+      "approvalStatus": "pending"
+    }
+  ],
+  "assessments": [],
+  "analyses": [],
+  "loops": [],
+  "aiLogs": [],
+  "auditLogs": []
+}
